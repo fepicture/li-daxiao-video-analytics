@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-10",
+  "collected_at": "2026-12-10T08:56:55.974Z",
+  "videos": {
+    "BV1mWXUB1E5y": {
+      "view": 27470,
+      "like": 607,
+      "favorite": 36,
+      "coin": 43,
+      "share": 40,
+      "danmaku": 44,
+      "reply": 187
+    },
+    "BV1uez4BpEMD": {
+      "view": 72577,
+      "like": 1534,
+      "favorite": 137,
+      "coin": 149,
+      "share": 464,
+      "danmaku": 0,
+      "reply": 1087
+    },
+    "BV1p43q6zEMR": {
+      "view": 394409,
+      "like": 5743,
+      "favorite": 1256,
+      "coin": 808,
+      "share": 1086,
+      "danmaku": 346,
+      "reply": 2231
+    },
+    "BV19rj16fEaT": {
+      "view": 50823,
+      "like": 969,
+      "favorite": 81,
+      "coin": 81,
+      "share": 195,
+      "danmaku": 48,
+      "reply": 1138
+    },
+    "BV1deEd6wEtD": {
+      "view": 26624,
+      "like": 732,
+      "favorite": 47,
+      "coin": 103,
+      "share": 54,
+      "danmaku": 62,
+      "reply": 312
+    },
+    "BV1r1V26NEN2": {
+      "view": 26473,
+      "like": 639,
+      "favorite": 46,
+      "coin": 62,
+      "share": 66,
+      "danmaku": 76,
+      "reply": 446
+    },
+    "BV1ihRuBsESo": {
+      "view": 24353,
+      "like": 678,
+      "favorite": 71,
+      "coin": 58,
+      "share": 46,
+      "danmaku": 76,
+      "reply": 250
+    },
+    "BV1pMXoBfEWN": {
+      "view": 24942,
+      "like": 682,
+      "favorite": 35,
+      "coin": 57,
+      "share": 64,
+      "danmaku": 47,
+      "reply": 324
+    }
+  }
+}
