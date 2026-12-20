@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-20",
+  "collected_at": "2026-12-20T20:13:11.194Z",
+  "videos": {
+    "BV1JH826zETM": {
+      "view": 69638,
+      "like": 2274,
+      "favorite": 251,
+      "coin": 415,
+      "share": 192,
+      "danmaku": 190,
+      "reply": 1081
+    },
+    "BV1qwGV6aEok": {
+      "view": 64407,
+      "like": 1945,
+      "favorite": 249,
+      "coin": 405,
+      "share": 118,
+      "danmaku": 159,
+      "reply": 884
+    },
+    "BV1X3LR67EfY": {
+      "view": 39878,
+      "like": 960,
+      "favorite": 177,
+      "coin": 125,
+      "share": 120,
+      "danmaku": 136,
+      "reply": 692
+    },
+    "BV1wWGX6DEDS": {
+      "view": 65882,
+      "like": 1213,
+      "favorite": 136,
+      "coin": 85,
+      "share": 348,
+      "danmaku": 112,
+      "reply": 725
+    },
+    "BV1FcD4BNECx": {
+      "view": 46286,
+      "like": 1028,
+      "favorite": 59,
+      "coin": 70,
+      "share": 115,
+      "danmaku": 55,
+      "reply": 514
+    }
+  }
+}
