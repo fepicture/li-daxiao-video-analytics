@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-25",
+  "collected_at": "2026-12-25T18:54:21.349Z",
+  "videos": {
+    "BV1xudfB2EaR": {
+      "view": 74730,
+      "like": 1514,
+      "favorite": 194,
+      "coin": 129,
+      "share": 215,
+      "danmaku": 95,
+      "reply": 626
+    },
+    "BV1UfddB1EQJ": {
+      "view": 27033,
+      "like": 776,
+      "favorite": 51,
+      "coin": 55,
+      "share": 47,
+      "danmaku": 25,
+      "reply": 231
+    }
+  }
+}
